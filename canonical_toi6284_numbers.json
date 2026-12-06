@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date_utc": "2026-12-06",
+  "attribution": {
+    "author": "Sean Russell",
+    "affiliation_short": "Space Dealer, Slop Dealer Research Institute",
+    "affiliation_full": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)",
+    "public_brand": "Space Dealer \u00b7 Slop Dealer Research Institute",
+    "programme_url": "https://slopdealer.com/research/programs/astronomy/",
+    "paper_id": "AS-003",
+    "paper_url": "https://slopdealer.com/research/papers/as-003/"
+  },
+  "study_role_and_prior_art": {
+    "role": "INDEPENDENT_MULTI_SECTOR_VALIDATION_AUDIT",
+    "is_original_discovery": false,
+    "primary_prior_discovery": "Tschudi (2026, arXiv:2607.23781), originally reporting TOI-6284.02 (5.24 d) and TOI-6284.03 (7.35 d)",
+    "additional_prior_community_reports": [
+      "David H. Brown (2026, Zenodo doi:10.5281/zenodo.23285521)",
+      "Zafer Kaya (2026, Zenodo doi:10.5281/zenodo.24803724 & 24823015; ExoFOP-TESS community reports uploaded 2026-12-04 and 2026-12-05)"
+    ],
+    "independent_validation_contribution": "Clean-room 6-sector SPOC 2-minute validation adding Sectors 62 and 90 alongside Sectors 9, 63, 89, and 99, joint 6-sector 2D TPF Gaia DR4 pixel attribution (+23.70 nats = 1.96e10:1 target odds), live Gemini-South 8m Zorro 562/832 nm speckle contrast curves integrated directly into adaptive tempered-SMC (FPP_raw = 0.0342%, NFPP = 4.06e-16), 10^5-orbit 2-planet N-body stability, and 6D Gaia DR4 thin-disk kinematics."
+  },
+  "target_identity": {
+    "designation": "TOI-6284.03 (TIC 286763141, 7.349 d Earth-sized candidate)",
+    "tic_id": 286763141,
+    "gaia_dr4_source_id": "5421345941377717760",
+    "ra_deg_tic": 150.350107,
+    "dec_deg_tic": -38.841039,
+    "known_inner_toi": {
+      "toi": "TOI-6284.01",
+      "disposition": "PC",
+      "period_d": 3.4475935,
+      "radius_re": 0.83
+    }
+  },
+  "host_star": {
+    "spectral_note": "Nearby M2V dwarf",
+    "tmag": 9.7233,
+    "vmag": 11.813,
+    "gmag_gaia_dr4": 10.8678,
+    "jmag_2mass": 8.33,
+    "teff_k": 3548.0,
+    "teff_err_k": 157.0,
+    "radius_rsun": 0.47,
+    "radius_err_rsun": 0.014,
+    "mass_msun": 0.4653,
+    "mass_err_msun": 0.0204,
+    "logg_cgs": 4.766,
+    "parallax_mas": 47.4635,
+    "distance_pc": 21.07,
+    "ruwe": 1.054,
+    "gaia_rv_kms": 9.757,
+    "galactic_6d": {
+      "population_class": "THIN_DISK",
+      "p_thin_disk": 0.9872,
+      "v_tot_lsr_kms": 36.81,
+      "l_z_kpc_kms": 1883.6
+    }
+  },
+  "photometry_and_parameters": {
+    "tess_sectors_all6": [
+      9,
+      62,
+      63,
+      89,
+      90,
+      99
+    ],
+    "added_spoc_sectors": [
+      62,
+      90
+    ],
+    "n_individual_unmasked_transits": 22,
+    "ephemeris_vetted": {
+      "period_d": 7.349284,
+      "t0_bjd_tdb": 2458551.87182
+    },
+    "ephemeris_6sector_refined": {
+      "period_d": 7.349324,
+      "t0_bjd_tdb": 2458551.860362,
+      "trapezoid_t14_h": 2.97,
+      "trapezoid_depth_ppm": 540.9,
+      "trapezoid_delta_chi2": 300.3,
+      "refined_white_snr": 17.12
+    },
+    "pdcsap_6sector_box": {
+      "depth_ppm": 456.0,
+      "depth_err_ppm": 34.4,
+      "snr_red_noise_adjusted": 13.26,
+      "beta_red_noise": 1.241
+    },
+    "radius_reconciled": {
+      "rp_re_box": 1.09,
+      "rp_err_re": 0.05,
+      "rp_re_trapezoid": 1.19,
+      "reconciliation_note": "6-sector PDCSAP box depth (456.0 +/- 34.4 ppm) with R_* = 0.470 +/- 0.014 R_sun gives 1.09 +/- 0.05 R_Earth (exact quadrature 1.0947 +/- 0.0526 R_Earth), while the 6-sector trapezoid model (540.9 ppm, T14 = 2.97 h) gives 1.19 R_Earth, matching the literature ~1.19 R_Earth Earth-sized classification."
+    },
+    "raw_sap_parity": {
+      "depth_ppm": 454.7,
+      "err_ppm": 39.0,
+      "snr": 11.66,
+      "sap_over_pdcsap": 0.997,
+      "mean_crowdsap": 0.97
+    },
+    "per_sector_pdcsap": [
+      {
+        "sector": 9,
+        "is_added_spoc_sector": false,
+        "n_transits": 4,
+        "depth_ppm": 492.9,
+        "err_ppm": 80.0,
+        "snr": 6.16
+      },
+      {
+        "sector": 62,
+        "is_added_spoc_sector": true,
+        "n_transits": 3,
+        "depth_ppm": 475.9,
+        "err_ppm": 92.7,
+        "snr": 5.13
+      },
+      {
+        "sector": 63,
+        "is_added_spoc_sector": false,
+        "n_transits": 4,
+        "depth_ppm": 423.7,
+        "err_ppm": 82.5,
+        "snr": 5.14
+      },
+      {
+        "sector": 89,
+        "is_added_spoc_sector": false,
+        "n_transits": 4,
+        "depth_ppm": 475.0,
+        "err_ppm": 82.0,
+        "snr": 5.79
+      },
+      {
+        "sector": 90,
+        "is_added_spoc_sector": true,
+        "n_transits": 4,
+        "depth_ppm": 419.5,
+        "err_ppm": 77.5,
+        "snr": 5.41
+      },
+      {
+        "sector": 99,
+        "is_added_spoc_sector": false,
+        "n_transits": 3,
+        "depth_ppm": 455.0,
+        "err_ppm": 100.1,
+        "snr": 4.55
+      }
+    ],
+    "stationarity_and_nulls": {
+      "weighted_mean_depth_ppm": 456.0,
+      "chi2": 0.688,
+      "dof": 5,
+      "p_value": 0.9836,
+      "min_loto_snr": 11.75,
+      "odd_depth_ppm": 367.5,
+      "even_depth_ppm": 523.4,
+      "z_odd_even": -2.25,
+      "secondary_depth_ppm": -62.1,
+      "z_secondary": -1.66,
+      "scrambled_null_trials": 4000,
+      "scrambled_null_z": 13.13,
+      "scrambled_null_p": 0.00025
+    }
+  },
+  "pixel_and_imaging_vetting": {
+    "n_tpf_sectors": 6,
+    "target_summed_dlogL": 96.31,
+    "next_best_summed_dlogL": 72.61,
+    "margin_nats": 23.7,
+    "odds_ratio_target_vs_next_best": 19620000000.0,
+    "n_sectors_target_individually_best": 5,
+    "n_pointing_dipole_sectors": 0,
+    "max_pos_corr_abs_z": 0.3643,
+    "per_sector": [
+      {
+        "sector": 9,
+        "is_added_spoc_sector": false,
+        "n_in_transit_cadences": 210,
+        "best_host_index": 0,
+        "target_host0_dlogL": 9.564,
+        "best_alt_dlogL": 7.34,
+        "best_host_margin_nats": 2.224,
+        "pos_corr_max_abs_z": 0.1385,
+        "pointing_dipole_flag": false,
+        "gpu_vs_cpu_fp64_max_abs_dlogL": 1.4033219031261979e-13
+      },
+      {
+        "sector": 62,
+        "is_added_spoc_sector": true,
+        "n_in_transit_cadences": 158,
+        "best_host_index": 1,
+        "target_host0_dlogL": 8.199,
+        "best_alt_dlogL": 8.427,
+        "best_host_margin_nats": 0.228,
+        "pos_corr_max_abs_z": 0.0458,
+        "pointing_dipole_flag": false,
+        "gpu_vs_cpu_fp64_max_abs_dlogL": 2.3092638912203256e-14
+      },
+      {
+        "sector": 63,
+        "is_added_spoc_sector": false,
+        "n_in_transit_cadences": 190,
+        "best_host_index": 0,
+        "target_host0_dlogL": 29.495,
+        "best_alt_dlogL": 20.585,
+        "best_host_margin_nats": 8.91,
+        "pos_corr_max_abs_z": 0.1841,
+        "pointing_dipole_flag": false,
+        "gpu_vs_cpu_fp64_max_abs_dlogL": 8.881784197001252e-14
+      },
+      {
+        "sector": 89,
+        "is_added_spoc_sector": false,
+        "n_in_transit_cadences": 211,
+        "best_host_index": 0,
+        "target_host0_dlogL": 25.984,
+        "best_alt_dlogL": 17.879,
+        "best_host_margin_nats": 8.105,
+        "pos_corr_max_abs_z": 0.0206,
+        "pointing_dipole_flag": false,
+        "gpu_vs_cpu_fp64_max_abs_dlogL": 2.842170943040401e-14
+      },
+      {
+        "sector": 90,
+        "is_added_spoc_sector": true,
+        "n_in_transit_cadences": 211,
+        "best_host_index": 0,
+        "target_host0_dlogL": 14.141,
+        "best_alt_dlogL": 13.325,
+        "best_host_margin_nats": 0.817,
+        "pos_corr_max_abs_z": 0.0247,
+        "pointing_dipole_flag": false,
+        "gpu_vs_cpu_fp64_max_abs_dlogL": 2.1316282072803006e-14
+      },
+      {
+        "sector": 99,
+        "is_added_spoc_sector": false,
+        "n_in_transit_cadences": 155,
+        "best_host_index": 0,
+        "target_host0_dlogL": 8.924,
+        "best_alt_dlogL": 8.691,
+        "best_host_margin_nats": 0.233,
+        "pos_corr_max_abs_z": 0.3643,
+        "pointing_dipole_flag": false,
+        "gpu_vs_cpu_fp64_max_abs_dlogL": 5.1514348342607263e-14
+      }
+    ],
+    "s63_centroid_note": "Sector 63 aperture difference-image centroid shows a 17.7 arcsec offset in edge pixels, yet full 2D TPF pixel modeling in Sector 63 strongly favors the target star by +8.91 nats, and joint 6-sector pixel odds reach +23.70 nats (1.96e10:1).",
+    "gemini_south_zorro_imaging": [
+      {
+        "date": "2024-03-15",
+        "telescope": "Gemini (8 m)",
+        "instrument": "Zorro",
+        "filter": "832: 832 (40) nm",
+        "contrast_limit": "delta 6.91 mag @ 0.5\"",
+        "observer": "cclark"
+      },
+      {
+        "date": "2024-03-15",
+        "telescope": "Gemini (8 m)",
+        "instrument": "Zorro",
+        "filter": "562: 562 (54) nm",
+        "contrast_limit": "delta 5.51 mag @ 0.5\"",
+        "observer": "cclark"
+      }
+    ]
+  },
+  "bayesian_validation_smc": {
+    "n_replicates": 8,
+    "n_particles": 1024,
+    "fpp_raw": 0.00034228305029819495,
+    "fpp_raw_pct": 0.0342,
+    "fpp_mc_upper_95_pct": 0.0401,
+    "nfpp_raw": 4.057707457768892e-16,
+    "fpp_prior_sensitivity_half_double_pct": [
+      0.0086,
+      0.1368
+    ],
+    "fpp_multiplicity_boosted_pct": 0.00285,
+    "dominating_false_positive": "BTP",
+    "dominating_false_positive_pct": 0.032,
+    "scenario_posteriors": {
+      "TP": {
+        "prior": 0.0195,
+        "posterior_prob": 0.9996555381838164,
+        "posterior_pct": 99.965554
+      },
+      "EB": {
+        "prior": 0.005070000000000001,
+        "posterior_prob": 8.025452578857738e-10,
+        "posterior_pct": 0.0
+      },
+      "EBx2P": {
+        "prior": 0.0027300000000000002,
+        "posterior_prob": 6.511059480136933e-10,
+        "posterior_pct": 0.0
+      },
+      "PTP": {
+        "prior": 0.0052499999999999995,
+        "posterior_prob": 1.653051865106346e-06,
+        "posterior_pct": 0.000165
+      },
+      "PEB": {
+        "prior": 0.001365,
+        "posterior_prob": 1.0563014806334632e-15,
+        "posterior_pct": 0.0
+      },
+      "PEBx2P": {
+        "prior": 0.0007349999999999999,
+        "posterior_prob": 1.7543549436304131e-15,
+        "posterior_pct": 0.0
+      },
+      "STP": {
+        "prior": 0.0052499999999999995,
+        "posterior_prob": 2.5787469254559972e-09,
+        "posterior_pct": 0.0
+      },
+      "SEB": {
+        "prior": 0.001365,
+        "posterior_prob": 2.0508442542732553e-10,
+        "posterior_pct": 0.0
+      },
+      "SEBx2P": {
+        "prior": 0.0007349999999999999,
+        "posterior_prob": 6.394054532965796e-07,
+        "posterior_pct": 6.4e-05
+      },
+      "DTP": {
+        "prior": 0.0015749999999999998,
+        "posterior_prob": 5.25714020346749e-07,
+        "posterior_pct": 5.3e-05
+      },
+      "DEB": {
+        "prior": 0.00040950000000000003,
+        "posterior_prob": 3.932022991526861e-18,
+        "posterior_pct": 0.0
+      },
+      "DEBx2P": {
+        "prior": 0.0002205,
+        "posterior_prob": 2.6791094324115274e-16,
+        "posterior_pct": 0.0
+      },
+      "BTP": {
+        "prior": 1.755388408630759e-05,
+        "posterior_prob": 0.00032034880876280985,
+        "posterior_pct": 0.032035
+      },
+      "BEB": {
+        "prior": 4.564009862439974e-06,
+        "posterior_prob": 1.878162544318835e-05,
+        "posterior_pct": 0.001878
+      },
+      "BEBx2P": {
+        "prior": 2.4575437720830627e-06,
+        "posterior_prob": 2.5089731530722946e-06,
+        "posterior_pct": 0.000251
+      },
+      "NEIGHBOR_ALL_HOSTS": {
+        "posterior_prob": 4.0577074577688915e-16,
+        "posterior_pct": 4e-14
+      }
+    },
+    "automated_quality_checks": {
+      "applicable_passed": 7,
+      "applicable_total": 7,
+      "not_applicable_count": 2,
+      "honest_summary_label": "7/7 applicable automated checks passed (2 N/A: Gaia epoch timing and RV exposure deduplication)"
+    }
+  },
+  "two_planet_dynamics_and_rv": {
+    "verdict": "STRICTLY_STABLE_ALL_E_UP_TO_0P15",
+    "period_ratio": 2.1317,
+    "mutual_hill_separation": 28.952,
+    "nbody_1e5_orbit_years": 944.0,
+    "stable_eccentricity_range": "Strictly stable across all tested e = 0.00 to 0.15",
+    "predicted_rv_k_ms_at_1p19_re": {
+      "otegi_rocky": 0.9,
+      "chen_kipping": 0.99
+    },
+    "rv_mass_status": "OPEN: no public high-precision radial-velocity time series; reachable by ESPRESSO, MAROON-X, or NIRPS."
+  },
+  "public_input_manifest": {
+    "tess_spoc_lightcurves": [
+      {
+        "sector": 9,
+        "filename": "tess2019058134432-s0009-0000000286763141-0139-s_lc.fits",
+        "sha256": "bfd12f2d038691592111f62e11bbf84704a935280f19f588b076c45b60f630b9"
+      },
+      {
+        "sector": 62,
+        "filename": "tess2023043185947-s0062-0000000286763141-0254-s_lc.fits",
+        "sha256": "e249ddabc4abe5097dae98f2a78d2d0a3cbb88b9cef94a20f56232c37e46be0b"
+      },
+      {
+        "sector": 63,
+        "filename": "tess2023069172124-s0063-0000000286763141-0255-s_lc.fits",
+        "sha256": "de0ffe85de415562d5834d4663a7dcc983f563488c2cd98dd7ebc956a0f5afdf"
+      },
+      {
+        "sector": 89,
+        "filename": "tess2025042113628-s0089-0000000286763141-0286-s_lc.fits",
+        "sha256": "27baa47041f47d40066f0575487c884b4aaf1b5305876a65a8046e1483009531"
+      },
+      {
+        "sector": 90,
+        "filename": "tess2025071122000-s0090-0000000286763141-0287-s_lc.fits",
+        "sha256": "68fbb0896bbc69d0cd4deb1d37f975b9e0b86fe824a6f30630eb034057603414"
+      },
+      {
+        "sector": 99,
+        "filename": "tess2026005125623-s0099-0000000286763141-0300-s_lc.fits",
+        "sha256": "6704a5362d1269fa1b97364598e1e7e737d213421bb14b08735ee383ca40140d"
+      }
+    ],
+    "tess_spoc_tpfs": [
+      {
+        "sector": 9,
+        "filename": "tess2019058134432-s0009-0000000286763141-0139-s_tp.fits",
+        "sha256": "2faad64d399430548777f000fceb88dc7674ddf001c7b07709a653a9a5814c72"
+      },
+      {
+        "sector": 62,
+        "filename": "tess2023043185947-s0062-0000000286763141-0254-s_tp.fits",
+        "sha256": "699740283a9deece93878ef34d7ed016b1bcc630ea88661d351134e43977fd66"
+      },
+      {
+        "sector": 63,
+        "filename": "tess2023069172124-s0063-0000000286763141-0255-s_tp.fits",
+        "sha256": "80f32182d9626ac6954f716e54be2b98399b5b1ffac6f7ea916f1c0215578294"
+      },
+      {
+        "sector": 89,
+        "filename": "tess2025042113628-s0089-0000000286763141-0286-s_tp.fits",
+        "sha256": "110c8db75257e6395f07b65b4f807bfe13894d380d8c203efdb78e04d4293880"
+      },
+      {
+        "sector": 90,
+        "filename": "tess2025071122000-s0090-0000000286763141-0287-s_tp.fits",
+        "sha256": "e24128711ef57ff1583137d3b05ed02fa525a0a6b4bd052f781b2400abe4042b"
+      },
+      {
+        "sector": 99,
+        "filename": "tess2026005125623-s0099-0000000286763141-0300-s_tp.fits",
+        "sha256": "349ab133acc506da6003eb24fc58b65d2c26cab520bc7366f789b4635e2fb233"
+      }
+    ],
+    "gemini_south_zorro_contrast_curves": [
+      {
+        "filename": "TOI6284I-cc20240315-562_sensitivity.dat",
+        "size_bytes": 3169,
+        "sha256": "164fa784460b9fa7d1d1553056598759a5e35bc03f8cf476e94aab577b0b624b",
+        "wavelength_nm": 562
+      },
+      {
+        "filename": "TOI6284I-cc20240315-832_sensitivity.dat",
+        "size_bytes": 3169,
+        "sha256": "303e399b6523c012bef67d05d68ba064e015317eeefb067e66e36a80ebb1517b",
+        "wavelength_nm": 832
+      }
+    ],
+    "exofop_snapshot": {
+      "filename": "exofop_tic_286763141.json",
+      "sha256": "16336626189d71b877425e6c4c9b6c4a3511529d4caae421ca2a25a599daebeb"
+    }
+  }
+}

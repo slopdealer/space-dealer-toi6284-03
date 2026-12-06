@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "generated_date_utc": "2026-12-06",
+  "target": "TOI-6284.03 / TIC 286763141 (Independent 6-Sector + Gemini-South Zorro Validation Audit)",
+  "tess_spoc_lightcurves": [
+    {
+      "sector": 9,
+      "filename": "tess2019058134432-s0009-0000000286763141-0139-s_lc.fits",
+      "sha256": "bfd12f2d038691592111f62e11bbf84704a935280f19f588b076c45b60f630b9"
+    },
+    {
+      "sector": 62,
+      "filename": "tess2023043185947-s0062-0000000286763141-0254-s_lc.fits",
+      "sha256": "e249ddabc4abe5097dae98f2a78d2d0a3cbb88b9cef94a20f56232c37e46be0b"
+    },
+    {
+      "sector": 63,
+      "filename": "tess2023069172124-s0063-0000000286763141-0255-s_lc.fits",
+      "sha256": "de0ffe85de415562d5834d4663a7dcc983f563488c2cd98dd7ebc956a0f5afdf"
+    },
+    {
+      "sector": 89,
+      "filename": "tess2025042113628-s0089-0000000286763141-0286-s_lc.fits",
+      "sha256": "27baa47041f47d40066f0575487c884b4aaf1b5305876a65a8046e1483009531"
+    },
+    {
+      "sector": 90,
+      "filename": "tess2025071122000-s0090-0000000286763141-0287-s_lc.fits",
+      "sha256": "68fbb0896bbc69d0cd4deb1d37f975b9e0b86fe824a6f30630eb034057603414"
+    },
+    {
+      "sector": 99,
+      "filename": "tess2026005125623-s0099-0000000286763141-0300-s_lc.fits",
+      "sha256": "6704a5362d1269fa1b97364598e1e7e737d213421bb14b08735ee383ca40140d"
+    }
+  ],
+  "tess_spoc_tpfs": [
+    {
+      "sector": 9,
+      "filename": "tess2019058134432-s0009-0000000286763141-0139-s_tp.fits",
+      "sha256": "2faad64d399430548777f000fceb88dc7674ddf001c7b07709a653a9a5814c72"
+    },
+    {
+      "sector": 62,
+      "filename": "tess2023043185947-s0062-0000000286763141-0254-s_tp.fits",
+      "sha256": "699740283a9deece93878ef34d7ed016b1bcc630ea88661d351134e43977fd66"
+    },
+    {
+      "sector": 63,
+      "filename": "tess2023069172124-s0063-0000000286763141-0255-s_tp.fits",
+      "sha256": "80f32182d9626ac6954f716e54be2b98399b5b1ffac6f7ea916f1c0215578294"
+    },
+    {
+      "sector": 89,
+      "filename": "tess2025042113628-s0089-0000000286763141-0286-s_tp.fits",
+      "sha256": "110c8db75257e6395f07b65b4f807bfe13894d380d8c203efdb78e04d4293880"
+    },
+    {
+      "sector": 90,
+      "filename": "tess2025071122000-s0090-0000000286763141-0287-s_tp.fits",
+      "sha256": "e24128711ef57ff1583137d3b05ed02fa525a0a6b4bd052f781b2400abe4042b"
+    },
+    {
+      "sector": 99,
+      "filename": "tess2026005125623-s0099-0000000286763141-0300-s_tp.fits",
+      "sha256": "349ab133acc506da6003eb24fc58b65d2c26cab520bc7366f789b4635e2fb233"
+    }
+  ],
+  "gemini_south_zorro_contrast_curves": [
+    {
+      "filename": "TOI6284I-cc20240315-562_sensitivity.dat",
+      "size_bytes": 3169,
+      "sha256": "164fa784460b9fa7d1d1553056598759a5e35bc03f8cf476e94aab577b0b624b",
+      "wavelength_nm": 562
+    },
+    {
+      "filename": "TOI6284I-cc20240315-832_sensitivity.dat",
+      "size_bytes": 3169,
+      "sha256": "303e399b6523c012bef67d05d68ba064e015317eeefb067e66e36a80ebb1517b",
+      "wavelength_nm": 832
+    }
+  ],
+  "exofop_snapshot": {
+    "filename": "exofop_tic_286763141.json",
+    "sha256": "16336626189d71b877425e6c4c9b6c4a3511529d4caae421ca2a25a599daebeb"
+  }
+}

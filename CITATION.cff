@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this independent validation bundle for TOI-6284.03, please cite this archive alongside prior discovery Tschudi (2026, arXiv:2607.23781)."
+title: "Independent 6-Sector TESS and Gemini-South 8m Zorro Validation Audit of TOI-6284.03 (TIC 286763141) (AS-003)"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+url: "https://slopdealer.com/research/papers/as-003/"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+keywords:
+  - "exoplanets"
+  - "TESS"
+  - "TOI-6284"
+  - "independent validation"
+  - "Gemini-South Zorro"
