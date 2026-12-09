@@ -1,4 +1,6 @@
-# Independent 6-Sector TESS & Gemini-South 8m Zorro Validation Audit of TOI-6284.03 (TIC 286763141)
+# Tschudi's 7.35-day Earth-sized transit candidate on the M dwarf TOI-6284 (TIC 286763141): an independent six-sector TESS re-analysis (AS-003)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Brand:** Space Dealer · Slop Dealer Research Institute  
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
