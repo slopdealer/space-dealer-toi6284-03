@@ -109,7 +109,7 @@ def main() -> int:
 
     text_exts = {".json", ".md", ".cff", ".py", ".txt"}
     leaks = []
-    for p in sorted(ROOT.rglob("*")):
+    for p in sorted([q for q in ROOT.rglob("*") if ".git" not in q.parts]):
         if not p.is_file():
             continue
         if p.suffix.lower() in text_exts or p.name in ("LICENSE", ".zenodo.json"):
