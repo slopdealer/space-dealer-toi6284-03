@@ -1,7 +1,7 @@
 {
   "title": "Tschudi's 7.35-day Earth-sized transit candidate on the M dwarf TOI-6284 (TIC 286763141): an independent six-sector TESS re-analysis (AS-003)",
   "upload_type": "dataset",
-  "description": "Independent clean-room multi-sector validation archive for the Earth-sized M-dwarf transit candidate TOI-6284.03 (TIC 286763141, P = 7.349324 d, R_p = 1.09 +/- 0.05 R_Earth box / 1.19 R_Earth trapezoid, d = 21.07 pc). Explicitly credits prior discovery by Tschudi (2026, arXiv:2607.23781) and community reports (Brown 2026; Kaya 2026; Dec 4-5, 2026 ExoFOP reports). Adds two additional TESS SPOC 2-minute sectors (Sectors 62 and 90 alongside Sectors 9, 63, 89, and 99; 22 unmasked transits, stationarity p = 0.984, raw SAP/PDCSAP = 0.997), 6-sector 2D TPF pixel attribution (+23.70 nats = 1.96e10:1 target odds, 0/6 pointing dipoles), live Gemini-South 8m Zorro 562/832 nm speckle contrast limits (0 companions) integrated into adaptive tempered-SMC (FPP_raw = 0.0342%, 95% UB 0.0401%, NFPP = 4.06e-16, FPP_mult = 0.00285%), 7/7 passing applicable automated checks (2 N/A), and 10^5-orbit 2-planet stability. Radial-velocity mass confirmation remains open (K = 0.90-0.99 m/s). Published by Space Dealer \u00b7 Slop Dealer Research Institute (https://slopdealer.com/research/papers/as-003/).",
+  "description": "Tschudi (2026) reported a 7.35-day transit candidate of about 1.04 Earth radii on the nearby M dwarf TOI-6284 (TIC 286763141), with a conservative false-positive probability of 25 percent. Our re-analysis adds two TESS sectors (six in all, 22 transits) and recovers the dip at 456 to 541 ppm, or 1.09 to 1.19 Earth radii. Our false-positive model gives 0.034 percent, but the pixel odds rest mainly on two sectors and Tschudi's 5.24-day candidate was not masked or modelled, so this remains a candidate with a lower model false-positive probability, not a validated planet. The signal has no official TOI or community TOI number yet. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-003/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -22,8 +22,8 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.0.0",
-  "publication_date": "2026-12-06",
+  "version": "1.1.0",
+  "publication_date": "2026-12-09",
   "related_identifiers": [
     {
       "identifier": "https://arxiv.org/abs/2607.23781",

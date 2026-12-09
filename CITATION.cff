@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this independent validation bundle for TOI-6284.03, please cite this archive alongside prior discovery Tschudi (2026, arXiv:2607.23781)."
 title: "Tschudi's 7.35-day Earth-sized transit candidate on the M dwarf TOI-6284 (TIC 286763141): an independent six-sector TESS re-analysis (AS-003)"
 type: dataset
-version: "1.0.0"
-date-released: "2026-12-06"
+version: "1.1.0"
+date-released: "2026-12-09"
 license: "MIT"
 url: "https://slopdealer.com/research/papers/as-003/"
 authors:
