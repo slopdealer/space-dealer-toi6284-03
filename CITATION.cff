@@ -7,8 +7,7 @@ date-released: "2026-12-09"
 license: "MIT"
 url: "https://slopdealer.com/research/papers/as-003/"
 authors:
-  - family-names: "Russell"
-    given-names: "Sean"
+  - name: "Space Dealer"
     affiliation: "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
 keywords:
   - "exoplanets"

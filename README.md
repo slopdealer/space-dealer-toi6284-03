@@ -3,7 +3,7 @@
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Brand:** Space Dealer · Slop Dealer Research Institute  
-**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
+**Author:** Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)  
 **Paper ID:** `AS-003` (`https://slopdealer.com/research/papers/as-003/`)  
 **Version:** `1.0.0` (2026-12-06)
 

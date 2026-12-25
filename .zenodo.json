@@ -4,7 +4,7 @@
   "description": "Tschudi (2026) reported a 7.35-day transit candidate of about 1.04 Earth radii on the nearby M dwarf TOI-6284 (TIC 286763141), with a conservative false-positive probability of 25 percent. Our re-analysis adds two TESS sectors (six in all, 22 transits) and recovers the dip at 456 to 541 ppm, or 1.09 to 1.19 Earth radii. Our false-positive model gives 0.034 percent, but the pixel odds rest mainly on two sectors and Tschudi's 5.24-day candidate was not masked or modelled, so this remains a candidate with a lower model false-positive probability, not a validated planet. The signal has no official TOI or community TOI number yet. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-003/",
   "creators": [
     {
-      "name": "Russell, Sean",
+      "name": "Space Dealer",
       "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
     }
   ],
